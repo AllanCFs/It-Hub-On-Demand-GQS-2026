@@ -1,6 +1,6 @@
-package br.com.ithub.service;
+package ithub.service;
 
-import br.com.ithub.domain.Equipamento;
+import ithub.domain.Equipamento;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;

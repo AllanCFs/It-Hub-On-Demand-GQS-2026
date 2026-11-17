@@ -1,4 +1,4 @@
-package br.com.ithub.domain;
+package ithub.domain;
 
 public class Anuncio {
     private String id;

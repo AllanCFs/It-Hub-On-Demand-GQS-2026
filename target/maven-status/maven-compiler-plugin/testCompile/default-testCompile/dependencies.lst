@@ -1,0 +1,22 @@
+classpath:C:\Users\pedro\OneDrive\Área de Trabalho\It_Hub_On_Demand\It-Hub-On-Demand-GQS-2026\target\classes	11:adce1a7fe802057e14926c7fa4eec2b09a5e8a4e34f881d4328749876fa5421f
+classpath:C:\Users\pedro\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.0\junit-jupiter-api-5.10.0.jar	210954:1794952875197
+classpath:C:\Users\pedro\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar	14304:1794952875229
+classpath:C:\Users\pedro\.m2\repository\org\junit\platform\junit-platform-commons\1.10.0\junit-platform-commons-1.10.0.jar	106236:1794952875248
+classpath:C:\Users\pedro\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar	6806:1794952875229
+classpath:C:\Users\pedro\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.0\junit-jupiter-engine-5.10.0.jar	244048:1794952875251
+classpath:C:\Users\pedro\.m2\repository\org\junit\platform\junit-platform-engine\1.10.0\junit-platform-engine-1.10.0.jar	204821:1794952875252
+classpath:C:\Users\pedro\.m2\repository\io\cucumber\cucumber-java\7.14.0\cucumber-java-7.14.0.jar	739093:1794952875317
+classpath:C:\Users\pedro\.m2\repository\io\cucumber\cucumber-core\7.14.0\cucumber-core-7.14.0.jar	2896324:1794952875412
+classpath:C:\Users\pedro\.m2\repository\io\cucumber\cucumber-gherkin\7.14.0\cucumber-gherkin-7.14.0.jar	7316:1794952875280
+classpath:C:\Users\pedro\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.14.0\cucumber-gherkin-messages-7.14.0.jar	28120:1794952875294
+classpath:C:\Users\pedro\.m2\repository\io\cucumber\gherkin\26.2.0\gherkin-26.2.0.jar	111240:1794952875303
+classpath:C:\Users\pedro\.m2\repository\io\cucumber\messages\22.0.0\messages-22.0.0.jar	90139:1794952875326
+classpath:C:\Users\pedro\.m2\repository\io\cucumber\tag-expressions\5.0.6\tag-expressions-5.0.6.jar	13329:1794952875343
+classpath:C:\Users\pedro\.m2\repository\io\cucumber\cucumber-expressions\16.1.2\cucumber-expressions-16.1.2.jar	78503:1794952875340
+classpath:C:\Users\pedro\.m2\repository\io\cucumber\datatable\7.14.0\datatable-7.14.0.jar	108335:1794952875358
+classpath:C:\Users\pedro\.m2\repository\io\cucumber\cucumber-plugin\7.14.0\cucumber-plugin-7.14.0.jar	33107:1794952875364
+classpath:C:\Users\pedro\.m2\repository\io\cucumber\docstring\7.14.0\docstring-7.14.0.jar	11850:1794952875389
+classpath:C:\Users\pedro\.m2\repository\io\cucumber\html-formatter\20.4.0\html-formatter-20.4.0.jar	593976:1794952875421
+classpath:C:\Users\pedro\.m2\repository\io\cucumber\junit-xml-formatter\0.2.0\junit-xml-formatter-0.2.0.jar	17008:1794952875394
+classpath:C:\Users\pedro\.m2\repository\io\cucumber\ci-environment\9.2.0\ci-environment-9.2.0.jar	49703:1794952875401
+classpath:C:\Users\pedro\.m2\repository\io\cucumber\cucumber-junit-platform-engine\7.14.0\cucumber-junit-platform-engine-7.14.0.jar	52130:1794952875426

@@ -1,7 +1,7 @@
-package br.com.ithub.service;
+package ithub.service;
 
-import br.com.ithub.domain.Anuncio;
-import br.com.ithub.domain.Usuario;
+import ithub.domain.Anuncio;
+import ithub.domain.Usuario;
 import java.util.List;
 import java.util.stream.Collectors;
 
