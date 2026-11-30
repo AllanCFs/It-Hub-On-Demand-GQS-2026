@@ -1,0 +1,12 @@
+ithub\domain\Anuncio.class
+ithub\service\EquipamentoService.class
+ithub\service\GeolocalizacaoService.class
+ithub\service\LocacaoService.class
+ithub\service\PrecificacaoService.class
+ithub\domain\Equipamento.class
+ithub\domain\ReservaLocacao.class
+ithub\domain\Usuario.class
+ithub\domain\ReservaLocacao$StatusReserva.class
+ithub\infra\PagamentoSplitAdapter.class
+ithub\infra\PagamentoSplitAdapter$ResultadoSplit.class
+ithub\ui\EquipamentoController.class
